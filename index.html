@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jupiter Construction - Telegram Бот</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="telegram-container">
+        <!-- Header -->
+        <div class="telegram-header">
+            <div class="header-content">
+                <div class="bot-avatar">🏗️</div>
+                <div class="bot-info">
+                    <div class="bot-name">Jupiter Construction</div>
+                    <div class="bot-status">онлайн</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chat Messages -->
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot-message">
+                <div class="message-content">
+                    <p>🏗️ Добро пожаловать в Jupiter Construction Company!</p>
+                    <p>👋 Я ваш виртуальный помощник. Помогу узнать о наших услугах, ценах и ответить на любые вопросы!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="chat-input-container">
+            <div class="chat-input-wrapper">
+                <input 
+                    type="text" 
+                    id="userInput" 
+                    class="chat-input" 
+                    placeholder="Напишите ваш вопрос..."
+                    autocomplete="off"
+                />
+                <button class="send-button" id="sendButton">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
